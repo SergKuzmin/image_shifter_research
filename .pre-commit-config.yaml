@@ -12,3 +12,9 @@
         hooks:
           - id: isort
             args: ["--profile", "black"]
+      - repo: https://github.com/RobertCraigie/pyright-python
+        rev: v1.1.370 # Use the latest stable version from PyPI or GitHub
+        hooks:
+          - id: pyright
+            # Optional: Add arguments for pyright, e.g., to specify a config file
+            # args: ["--config", "pyrightconfig.json"]
